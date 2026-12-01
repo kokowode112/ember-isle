@@ -1,0 +1,8 @@
+# Never commit secrets or the kit — the submitted repo must be public.
+solana-keypair.json
+*.keypair.json
+kit/
+kit.tar.gz
+out/
+node_modules/
+.DS_Store
